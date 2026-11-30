@@ -1,0 +1,5 @@
+.venv/
+.env
+01_Raw_Data/
+03_Analysis/*.db
+03_Analysis/faers_reactions_long.csv

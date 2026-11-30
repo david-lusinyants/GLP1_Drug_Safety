@@ -1,0 +1,115 @@
+analysis,drug,category,reports_with_category,drug_reports,comparator_with_category,comparator_reports,prr,ci_low,ci_high
+all months,dulaglutide,"Appetite, hunger & weight loss",5319,66712,24938,263437,0.842,0.819,0.866
+all months,dulaglutide,Dehydration & kidney,1899,66712,7785,263437,0.963,0.917,1.012
+all months,dulaglutide,Digestive,16166,66712,76550,263437,0.834,0.822,0.846
+all months,dulaglutide,Dosing & use errors,17063,66712,70901,263437,0.95,0.937,0.964
+all months,dulaglutide,Eyes & vision,2574,66712,10046,263437,1.012,0.97,1.056
+all months,dulaglutide,General symptoms,6997,66712,31451,263437,0.879,0.857,0.9
+all months,dulaglutide,Heart & blood pressure,2804,66712,12285,263437,0.901,0.866,0.938
+all months,dulaglutide,Infection & breathing,2885,66712,10225,263437,1.114,1.07,1.16
+all months,dulaglutide,Injection site reactions,14416,66712,36358,263437,1.566,1.539,1.593
+all months,dulaglutide,"Lack of effect, glucose or weight rise",12064,66712,26161,263437,1.821,1.785,1.857
+all months,dulaglutide,Low blood sugar,1866,66712,3909,263437,1.885,1.785,1.991
+all months,dulaglutide,Mood & sleep,1347,66712,11295,263437,0.471,0.445,0.498
+all months,dulaglutide,Off-label use,1280,66712,21598,263437,0.234,0.221,0.247
+all months,dulaglutide,Other,18183,66712,83350,263437,0.861,0.85,0.873
+all months,dulaglutide,"Pain, muscle & joints",2002,66712,10691,263437,0.739,0.706,0.775
+all months,dulaglutide,Pancreas & gallbladder,2244,66712,8706,263437,1.018,0.972,1.065
+all months,dulaglutide,Pen & device problems,531,66712,5200,263437,0.403,0.369,0.441
+all months,dulaglutide,"Product storage, label & packaging",588,66712,3675,263437,0.632,0.579,0.689
+all months,dulaglutide,"Skin, hair & allergy",2969,66712,15921,263437,0.736,0.709,0.765
+all months,semaglutide,"Appetite, hunger & weight loss",14334,91108,15923,239041,2.362,2.312,2.413
+all months,semaglutide,Dehydration & kidney,4347,91108,5337,239041,2.137,2.055,2.223
+all months,semaglutide,Digestive,33071,91108,59645,239041,1.455,1.439,1.471
+all months,semaglutide,Dosing & use errors,11122,91108,76842,239041,0.38,0.373,0.387
+all months,semaglutide,Eyes & vision,6363,91108,6257,239041,2.668,2.579,2.761
+all months,semaglutide,General symptoms,14008,91108,24440,239041,1.504,1.475,1.533
+all months,semaglutide,Heart & blood pressure,6558,91108,8531,239041,2.017,1.955,2.081
+all months,semaglutide,Infection & breathing,5279,91108,7831,239041,1.769,1.709,1.83
+all months,semaglutide,Injection site reactions,3543,91108,47231,239041,0.197,0.19,0.203
+all months,semaglutide,"Lack of effect, glucose or weight rise",10285,91108,27940,239041,0.966,0.945,0.987
+all months,semaglutide,Low blood sugar,1936,91108,3839,239041,1.323,1.253,1.397
+all months,semaglutide,Mood & sleep,6140,91108,6502,239041,2.478,2.395,2.563
+all months,semaglutide,Off-label use,11925,91108,10953,239041,2.857,2.787,2.928
+all months,semaglutide,Other,46430,91108,55103,239041,2.211,2.189,2.232
+all months,semaglutide,"Pain, muscle & joints",5295,91108,7398,239041,1.878,1.814,1.944
+all months,semaglutide,Pancreas & gallbladder,4950,91108,6000,239041,2.165,2.086,2.246
+all months,semaglutide,Pen & device problems,3710,91108,2021,239041,4.816,4.565,5.082
+all months,semaglutide,"Product storage, label & packaging",1671,91108,2592,239041,1.691,1.591,1.798
+all months,semaglutide,"Skin, hair & allergy",6398,91108,12492,239041,1.344,1.305,1.384
+all months,tirzepatide,"Appetite, hunger & weight loss",10604,172329,19653,157820,0.494,0.483,0.505
+all months,tirzepatide,Dehydration & kidney,3438,172329,6246,157820,0.504,0.484,0.525
+all months,tirzepatide,Digestive,43479,172329,49237,157820,0.809,0.8,0.818
+all months,tirzepatide,Dosing & use errors,59779,172329,28185,157820,1.942,1.918,1.967
+all months,tirzepatide,Eyes & vision,3683,172329,8937,157820,0.377,0.363,0.392
+all months,tirzepatide,General symptoms,17443,172329,21005,157820,0.761,0.746,0.775
+all months,tirzepatide,Heart & blood pressure,5727,172329,9362,157820,0.56,0.542,0.579
+all months,tirzepatide,Infection & breathing,4946,172329,8164,157820,0.555,0.536,0.574
+all months,tirzepatide,Injection site reactions,32815,172329,17959,157820,1.673,1.645,1.702
+all months,tirzepatide,"Lack of effect, glucose or weight rise",15876,172329,22349,157820,0.651,0.638,0.663
+all months,tirzepatide,Low blood sugar,1973,172329,3802,157820,0.475,0.45,0.502
+all months,tirzepatide,Mood & sleep,5155,172329,7487,157820,0.631,0.609,0.653
+all months,tirzepatide,Off-label use,9673,172329,13205,157820,0.671,0.654,0.688
+all months,tirzepatide,Other,36920,172329,64613,157820,0.523,0.518,0.529
+all months,tirzepatide,"Pain, muscle & joints",5396,172329,7297,157820,0.677,0.654,0.701
+all months,tirzepatide,Pancreas & gallbladder,3756,172329,7194,157820,0.478,0.46,0.497
+all months,tirzepatide,Pen & device problems,1490,172329,4241,157820,0.322,0.303,0.341
+all months,tirzepatide,"Product storage, label & packaging",2004,172329,2259,157820,0.812,0.765,0.862
+all months,tirzepatide,"Skin, hair & allergy",9523,172329,9367,157820,0.931,0.906,0.957
+excluding semaglutide spike months,dulaglutide,"Appetite, hunger & weight loss",5319,66712,15486,218111,1.123,1.09,1.157
+excluding semaglutide spike months,dulaglutide,Dehydration & kidney,1899,66712,6341,218111,0.979,0.931,1.03
+excluding semaglutide spike months,dulaglutide,Digestive,16166,66712,59732,218111,0.885,0.872,0.898
+excluding semaglutide spike months,dulaglutide,Dosing & use errors,17063,66712,63928,218111,0.873,0.86,0.885
+excluding semaglutide spike months,dulaglutide,Eyes & vision,2574,66712,7551,218111,1.114,1.067,1.164
+excluding semaglutide spike months,dulaglutide,General symptoms,6997,66712,23149,218111,0.988,0.964,1.014
+excluding semaglutide spike months,dulaglutide,Heart & blood pressure,2804,66712,10145,218111,0.904,0.867,0.941
+excluding semaglutide spike months,dulaglutide,Infection & breathing,2885,66712,7708,218111,1.224,1.174,1.276
+excluding semaglutide spike months,dulaglutide,Injection site reactions,14416,66712,34146,218111,1.38,1.356,1.405
+excluding semaglutide spike months,dulaglutide,"Lack of effect, glucose or weight rise",12064,66712,19920,218111,1.98,1.939,2.022
+excluding semaglutide spike months,dulaglutide,Low blood sugar,1866,66712,2938,218111,2.077,1.961,2.199
+excluding semaglutide spike months,dulaglutide,Mood & sleep,1347,66712,9194,218111,0.479,0.453,0.507
+excluding semaglutide spike months,dulaglutide,Off-label use,1280,66712,14673,218111,0.285,0.27,0.302
+excluding semaglutide spike months,dulaglutide,Other,18183,66712,63731,218111,0.933,0.92,0.946
+excluding semaglutide spike months,dulaglutide,"Pain, muscle & joints",2002,66712,7918,218111,0.827,0.788,0.868
+excluding semaglutide spike months,dulaglutide,Pancreas & gallbladder,2244,66712,6909,218111,1.062,1.013,1.113
+excluding semaglutide spike months,dulaglutide,Pen & device problems,531,66712,3130,218111,0.555,0.506,0.608
+excluding semaglutide spike months,dulaglutide,"Product storage, label & packaging",588,66712,2625,218111,0.732,0.67,0.801
+excluding semaglutide spike months,dulaglutide,"Skin, hair & allergy",2969,66712,12216,218111,0.795,0.764,0.826
+excluding semaglutide spike months,semaglutide,"Appetite, hunger & weight loss",4882,45782,15923,239041,1.601,1.553,1.65
+excluding semaglutide spike months,semaglutide,Dehydration & kidney,2903,45782,5337,239041,2.84,2.718,2.968
+excluding semaglutide spike months,semaglutide,Digestive,16253,45782,59645,239041,1.423,1.403,1.443
+excluding semaglutide spike months,semaglutide,Dosing & use errors,4149,45782,76842,239041,0.282,0.274,0.29
+excluding semaglutide spike months,semaglutide,Eyes & vision,3868,45782,6257,239041,3.228,3.105,3.356
+excluding semaglutide spike months,semaglutide,General symptoms,5706,45782,24440,239041,1.219,1.187,1.252
+excluding semaglutide spike months,semaglutide,Heart & blood pressure,4418,45782,8531,239041,2.704,2.611,2.8
+excluding semaglutide spike months,semaglutide,Infection & breathing,2762,45782,7831,239041,1.842,1.765,1.921
+excluding semaglutide spike months,semaglutide,Injection site reactions,1331,45782,47231,239041,0.147,0.139,0.155
+excluding semaglutide spike months,semaglutide,"Lack of effect, glucose or weight rise",4044,45782,27940,239041,0.756,0.732,0.78
+excluding semaglutide spike months,semaglutide,Low blood sugar,965,45782,3839,239041,1.312,1.224,1.407
+excluding semaglutide spike months,semaglutide,Mood & sleep,4039,45782,6502,239041,3.243,3.123,3.369
+excluding semaglutide spike months,semaglutide,Off-label use,5000,45782,10953,239041,2.383,2.309,2.461
+excluding semaglutide spike months,semaglutide,Other,26811,45782,55103,239041,2.54,2.514,2.568
+excluding semaglutide spike months,semaglutide,"Pain, muscle & joints",2522,45782,7398,239041,1.78,1.703,1.86
+excluding semaglutide spike months,semaglutide,Pancreas & gallbladder,3153,45782,6000,239041,2.744,2.631,2.861
+excluding semaglutide spike months,semaglutide,Pen & device problems,1640,45782,2021,239041,4.237,3.973,4.519
+excluding semaglutide spike months,semaglutide,"Product storage, label & packaging",621,45782,2592,239041,1.251,1.147,1.365
+excluding semaglutide spike months,semaglutide,"Skin, hair & allergy",2693,45782,12492,239041,1.126,1.081,1.172
+excluding semaglutide spike months,tirzepatide,"Appetite, hunger & weight loss",10604,172329,10201,112494,0.679,0.661,0.697
+excluding semaglutide spike months,tirzepatide,Dehydration & kidney,3438,172329,4802,112494,0.467,0.448,0.488
+excluding semaglutide spike months,tirzepatide,Digestive,43479,172329,32419,112494,0.875,0.865,0.886
+excluding semaglutide spike months,tirzepatide,Dosing & use errors,59779,172329,21212,112494,1.84,1.815,1.865
+excluding semaglutide spike months,tirzepatide,Eyes & vision,3683,172329,6442,112494,0.373,0.359,0.388
+excluding semaglutide spike months,tirzepatide,General symptoms,17443,172329,12703,112494,0.896,0.877,0.916
+excluding semaglutide spike months,tirzepatide,Heart & blood pressure,5727,172329,7222,112494,0.518,0.5,0.535
+excluding semaglutide spike months,tirzepatide,Infection & breathing,4946,172329,5647,112494,0.572,0.551,0.594
+excluding semaglutide spike months,tirzepatide,Injection site reactions,32815,172329,15747,112494,1.36,1.337,1.384
+excluding semaglutide spike months,tirzepatide,"Lack of effect, glucose or weight rise",15876,172329,16108,112494,0.643,0.63,0.657
+excluding semaglutide spike months,tirzepatide,Low blood sugar,1973,172329,2831,112494,0.455,0.43,0.482
+excluding semaglutide spike months,tirzepatide,Mood & sleep,5155,172329,5386,112494,0.625,0.602,0.649
+excluding semaglutide spike months,tirzepatide,Off-label use,9673,172329,6280,112494,1.005,0.975,1.037
+excluding semaglutide spike months,tirzepatide,Other,36920,172329,44994,112494,0.536,0.53,0.542
+excluding semaglutide spike months,tirzepatide,"Pain, muscle & joints",5396,172329,4524,112494,0.779,0.749,0.809
+excluding semaglutide spike months,tirzepatide,Pancreas & gallbladder,3756,172329,5397,112494,0.454,0.436,0.473
+excluding semaglutide spike months,tirzepatide,Pen & device problems,1490,172329,2171,112494,0.448,0.42,0.478
+excluding semaglutide spike months,tirzepatide,"Product storage, label & packaging",2004,172329,1209,112494,1.082,1.008,1.162
+excluding semaglutide spike months,tirzepatide,"Skin, hair & allergy",9523,172329,5662,112494,1.098,1.063,1.134
