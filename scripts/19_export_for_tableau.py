@@ -7,6 +7,9 @@ ROOT = os.path.join(os.path.dirname(__file__), "..")
 OUT = os.path.join(ROOT, "04_Dashboard")
 os.makedirs(OUT, exist_ok=True)
 conn = sqlite3.connect(os.path.join(ROOT, "03_Analysis", "glp1.db"))
+LABEL = """CASE WHEN r.brands='UNBRANDED' THEN 'UNBRANDED (' || r.drug || ')'
+WHEN r.brands LIKE '%;%' THEN 'MULTIPLE BRANDS (' || r.drug || ')'
+ELSE r.brands END"""
 
 BUCKET = {
     "Pen & device problems": "Pen & device",
@@ -55,7 +58,7 @@ def flag(cat, name):
 
 # 3. brand summary
 b = pd.read_sql(f"""
-SELECT r.brands AS brand, r.drug, COUNT(*) AS reports,
+SELECT {LABEL} AS brand, r.drug, COUNT(*) AS reports,
   ROUND(100.0*SUM(d.k IS NOT NULL)/COUNT(*),1) AS dosing_err_pct,
   ROUND(100.0*SUM(p.k IS NOT NULL)/COUNT(*),1) AS pen_device_pct,
   ROUND(100.0*SUM(i.k IS NOT NULL)/COUNT(*),1) AS injection_site_pct,
@@ -64,18 +67,18 @@ FROM reports r
 {flag('Dosing & use errors','d')}
 {flag('Pen & device problems','p')}
 {flag('Injection site reactions','i')}
-GROUP BY r.brands, r.drug ORDER BY reports DESC
+GROUP BY {LABEL}, r.drug ORDER BY reports DESC
 """, conn)
 b.to_csv(os.path.join(OUT, "brand_summary.csv"), index=False)
 
 # 4. pen/device share by brand and year
 y = pd.read_sql(f"""
-SELECT r.brands AS brand, r.received_year AS year, COUNT(*) AS reports,
+SELECT {LABEL} AS brand, r.received_year AS year, COUNT(*) AS reports,
   SUM(p.k IS NOT NULL) AS pen_device_reports,
   ROUND(100.0*SUM(p.k IS NOT NULL)/COUNT(*),1) AS pen_device_pct
 FROM reports r
 {flag('Pen & device problems','p')}
-GROUP BY r.brands, r.received_year ORDER BY r.brands, r.received_year
+GROUP BY {LABEL}, r.received_year ORDER BY r.brands, r.received_year
 """, conn)
 y.to_csv(os.path.join(OUT, "brand_year_pen_device.csv"), index=False)
 conn.close()

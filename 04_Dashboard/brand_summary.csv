@@ -5,11 +5,8 @@ TRULICITY,dulaglutide,66626,25.6,0.8,21.6,21.9
 OZEMPIC,semaglutide,55825,13.9,3.0,2.6,49.0
 WEGOVY,semaglutide,23741,10.4,8.3,8.4,44.1
 RYBELSUS,semaglutide,5941,6.0,0.1,0.1,54.5
-UNBRANDED,semaglutide,4816,8.7,0.5,1.2,69.1
-MOUNJARO;ZEPBOUND,tirzepatide,3165,12.0,0.3,8.5,55.3
-OZEMPIC;RYBELSUS,semaglutide,386,10.1,0.5,0.8,84.7
-OZEMPIC;WEGOVY,semaglutide,384,16.7,3.1,2.3,74.2
-UNBRANDED,tirzepatide,181,12.7,0.0,12.7,60.8
-UNBRANDED,dulaglutide,86,11.6,0.0,3.5,40.7
-RYBELSUS;WEGOVY,semaglutide,11,9.1,9.1,9.1,81.8
-OZEMPIC;RYBELSUS;WEGOVY,semaglutide,4,0.0,0.0,0.0,75.0
+UNBRANDED (semaglutide),semaglutide,4816,8.7,0.5,1.2,69.1
+MULTIPLE BRANDS (tirzepatide),tirzepatide,3165,12.0,0.3,8.5,55.3
+MULTIPLE BRANDS (semaglutide),semaglutide,785,13.2,1.9,1.7,79.5
+UNBRANDED (tirzepatide),tirzepatide,181,12.7,0.0,12.7,60.8
+UNBRANDED (dulaglutide),dulaglutide,86,11.6,0.0,3.5,40.7
